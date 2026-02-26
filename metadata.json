@@ -1,0 +1,5 @@
+{
+  "name": "Learning Management System",
+  "description": "A comprehensive Learning Management System for managing online education with role-based access for Admins, Instructors, Students, and Content Creators.",
+  "requestFramePermissions": []
+}
